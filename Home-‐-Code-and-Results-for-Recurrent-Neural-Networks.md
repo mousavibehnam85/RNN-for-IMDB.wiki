@@ -1,9 +1,7 @@
 Welcome to the RNN-for-IMDB wiki!
 
-# RNNs are a type of neural network architecture designed for processing sequential data. They have loops or connections that allow 
-# information to be passed from one step of the sequence to the next. This architecture is suitable for tasks where the order or context of
-# the input data is important, such as natural language processing, time series analysis, and speech recognition.
- ## RNN Neural Network
+# RNNs are a type of neural network architecture designed for processing sequential data. They have loops or connections that allow information to be passed from one step of the sequence to the next. This architecture is suitable for tasks where the order or context the input data is important, such as natural language processing, time series analysis, and speech recognition.
+ ##RNN Neural Network
  # IMDB sequential data analysis
     import numpy as np
     from tensorflow.keras.datasets import imdb
